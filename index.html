@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>علی کے لیے ایک خاص تحفہ</title>
+<meta name="theme-color" content="#fbe3ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .letterFull{justify-content:flex-start}
+  .letterFull .paper{margin-top:auto;flex-shrink:0}
+  #letterNext{margin-bottom:auto;flex-shrink:0}
+  #lGreet,#lBody{text-align:center;unicode-bidi:plaintext}
+</style>
+</head>
+<body class="locked">
+
+<div id="dream"><div class="glow"></div><p id="welcome">نئی دنیا میں خوش آمدید</p></div>
+<div id="curtain" aria-hidden="true"><div class="cur l"></div><div class="cur r"></div><div class="valance"></div></div>
+
+<div id="lock">
+  <svg id="padlock" class="padlock" viewBox="0 0 100 120" aria-hidden="true">
+    <path class="shackle" d="M30 54 V38 a20 20 0 0 1 40 0 V54" fill="none" stroke="#f5d7ff" stroke-width="9" stroke-linecap="round"/>
+    <rect x="16" y="52" width="68" height="56" rx="14" fill="url(#lg)"/>
+    <circle cx="50" cy="78" r="7" fill="#2a0f45"/>
+    <rect x="47" y="80" width="6" height="14" rx="3" fill="#2a0f45"/>
+    <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ad5"/><stop offset="1" stop-color="#9a7bff"/></linearGradient></defs>
+  </svg>
+  <h1 id="lockTitle">علی، آپ کے لیے ایک سرپرائز ہے</h1>
+  <p id="lockMsg">اندر جانے کے لیے خفیہ کوڈ لکھیں</p>
+  <div id="cd"></div>
+  <form id="pinForm" autocomplete="off">
+    <input id="pin" type="text" maxlength="12" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="••••••" aria-label="خفیہ کوڈ">
+    <button id="openBtn" type="submit">کھولیں</button>
+  </form>
+  <p id="hint"></p>
+</div>
+
+<div id="flash"></div>
+<div id="bar" aria-hidden="true"><i></i><b id="cnt"></b></div>
+<div id="petals" aria-hidden="true"></div>
+
+<main id="app">
+
+  <section class="step" id="s0">
+    <div class="loader"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/></svg><i class="lh">❤</i></div>
+    <h2 class="ttl small">آپ کے لیے کچھ خاص تیار ہو رہا ہے…</h2>
+    <p class="sub">بس ایک لمحہ</p>
+  </section>
+
+  <section class="step" id="s1">
+    <div class="avatar" data-char="0"></div>
+    <h2 class="ttl">اس دن کو ہمیشہ یاد رکھیں</h2>
+    <div class="cal">
+      <div class="calHead" id="calHead"></div>
+      <div class="calGrid" id="calGrid"></div>
+    </div>
+    <p class="dateBig" id="dateBig"></p>
+    <p class="sub">یہ تاریخ ہمیشہ کے لیے محفوظ کر لیں۔</p>
+    <button class="btn next">آگے ←</button>
+  </section>
+
+  <section class="step" id="s2">
+    <h2 class="ttl">آج کیک کاٹنے کی باری ہے</h2>
+    <div class="cakeStage">
+      <div class="who left" data-char="0"><div class="bubble" id="bub0"></div></div>
+      <svg id="cakeSvg" viewBox="0 0 300 230" aria-label="کیک">
+        <ellipse cx="150" cy="208" rx="132" ry="14" fill="#f3d9e6"/>
+        <rect x="190" y="135" width="70" height="65" fill="#ffe6b0"/>
+        <g id="slice">
+          <path d="M190 135h58a12 12 0 0 1 12 12v41a12 12 0 0 1-12 12h-58z" fill="#ff8fbe"/>
+          <path d="M190 135h58a12 12 0 0 1 12 12v6c-10 6-14-4-24 2s-16-4-26 2-14-4-20 0z" fill="#ffd6e8"/>
+        </g>
+        <path d="M52 135h138v65H52a12 12 0 0 1-12-12v-41a12 12 0 0 1 12-12z" fill="#ff8fbe"/>
+        <path d="M52 135h138v18c-12 6-16-4-28 2s-18-4-30 2-18-4-30 2-16-4-26 0-10-4-14 2-6 4-12-2c-6-2-10 0-12-4v-14a12 12 0 0 1 12-6z" fill="#ffd6e8"/>
+        <rect x="80" y="86" width="140" height="52" rx="10" fill="#c7a8ff"/>
+        <path d="M80 96a10 10 0 0 1 10-10h120a10 10 0 0 1 10 10v8c-12 6-16-4-28 2s-18-4-30 2-18-4-30 2-16-4-26 0-10-2-26-2z" fill="#eadcff"/>
+        <g fill="#e11d48"><path d="M70 170q8-10 16 0q-8 12-16 0z"/><path d="M110 176q8-10 16 0q-8 12-16 0z"/><path d="M150 170q8-10 16 0q-8 12-16 0z"/></g>
+        <g class="cdl"><rect x="112" y="58" width="8" height="30" rx="3" fill="#fff"/><rect x="146" y="58" width="8" height="30" rx="3" fill="#ffd6e8"/><rect x="180" y="58" width="8" height="30" rx="3" fill="#fff"/></g>
+        <g id="flames"><ellipse class="fl" cx="116" cy="48" rx="6" ry="10" fill="#ffc94d"/><ellipse class="fl" cx="150" cy="48" rx="6" ry="10" fill="#ffc94d"/><ellipse class="fl" cx="184" cy="48" rx="6" ry="10" fill="#ffc94d"/></g>
+        <g id="knife"><rect x="224" y="20" width="7" height="100" rx="2" fill="#dfe5ee"/><rect x="221" y="-30" width="13" height="52" rx="5" fill="#7a3a2a"/></g>
+      </svg>
+      <div class="who right" data-char="1"><div class="bubble" id="bub1"></div></div>
+    </div>
+    <p class="sub" id="cakeTip">پہلے دعا مانگیں، پھر شمعیں بجھائیں</p>
+    <button class="btn" id="cakeBtn">شمعیں بجھائیں</button>
+    <button class="btn next hid" id="cakeNext">آگے ←</button>
+  </section>
+
+  <section class="step dark" id="s3">
+    <div id="moon"><canvas id="scene"></canvas></div>
+    <button class="btn next hid" id="sceneNext">آگے ←</button>
+  </section>
+
+  <section class="step" id="s4">
+    <h2 class="ttl">ستاروں کا دل</h2>
+    <p class="sub">چھو کر یا کھینچ کر اپنے دل کو گھمائیں ✨</p>
+    <canvas id="heartCv"></canvas>
+    <button class="btn next hid" id="heartNext">آگے ←</button>
+  </section>
+
+  <section class="step" id="s5">
+    <h2 class="ttl">دل سے ایک خط</h2>
+    <p class="sub" id="envTip">خط کھولنے کے لیے لفافے کو چھوئیں</p>
+    <div class="env" id="env">
+      <div class="envBack"></div>
+      <div class="paperIn"></div>
+      <div class="envFront"></div>
+      <div class="envFlap"></div>
+      <div class="seal">❤</div>
+    </div>
+    <div class="letterFull" id="letterFull">
+      <div class="paper">
+        <h3 id="lGreet"></h3>
+        <p id="lBody"></p>
+        <p id="lSign"></p>
+      </div>
+      <button class="btn next hid" id="letterNext">آگے ←</button>
+    </div>
+  </section>
+
+  <section class="step" id="s6">
+    <div class="avatar" data-char="1"></div>
+    <h2 class="ttl">آپ کے لیے دعائیں ❤</h2>
+    <p class="sub">کیونکہ آپ ایک دعا سے کہیں زیادہ کے حق دار ہیں…</p>
+    <div class="wishes" id="wishes"></div>
+    <button class="btn next hid" id="wishNext">آگے ←</button>
+  </section>
+
+  <section class="step" id="s7">
+    <h2 class="ttl small" id="stTitle">ہماری کہانی</h2>
+    <figure class="frame" id="frame"><img id="stImg" alt=""><div class="miss" id="stMiss"></div><figcaption id="stCap"></figcaption></figure>
+    <p class="sub" id="stNo"></p>
+    <button class="btn" id="stNext">آگے ←</button>
+  </section>
+
+  <section class="step dark" id="s8">
+    <canvas id="fw"></canvas>
+    <div class="finale">
+      <div class="who both"><div class="who" data-char="0"><div class="bubble show" id="fb0"></div></div><div class="who" data-char="1"><div class="bubble" id="fb1"></div></div></div>
+      <h2 class="hb">Happy Birthday <span>❤</span></h2>
+      <p class="fline" id="fLine1">آپ کی زندگی ہمیشہ آپ کے دل جتنی خوبصورت رہے۔</p>
+      <p class="fline script" id="fLine2">بہت محبت سے، صرف آپ کے لیے۔</p>
+      <p class="fline sign" id="fSign"></p>
+      <button class="btn ghost" id="replay">دوبارہ دیکھیں ↻</button>
+    </div>
+  </section>
+</main>
+
+<canvas id="fx"></canvas>
+
+<script src="script.js"></script>
+<script>
+CONFIG.pin = "CUPCAKE";
+CONFIG.from = "آپ کی گندی بچی";
+$("fSign").textContent = CONFIG.from;
+
+LETTER.greet = "Happy Birthday Mere Mohtram🫀🎂✨";
+LETTER.body = `آخر وہ مہینہ آ ہی گیا جس کا مجھے بے صبری سے انتظار تھا🫂💋
+I'm Blessed To Have Him😭♥️🌸
+He's The Bestest Person In The Whole World😭🌍💋
+میری زندگی😭🌷💍
+
+I Lubbbb Youuuuu Soooooo muchhhhh bestoo Jee😭❤️🫂🫶
+I'm Nothing Without You😭🌸🤍
+میــــــری جـــــــان😭💗💫
+I Can't Describe You In Words😭✨❤‍🩹
+Litreally I'm Really Very Luckyyy To Have You In My Life Meri Jaan😭💫💗
+Hamesha Mery Sth Rahein Or Khush Rahein😽😭🫶🌷
+
+تمہیں دیکھا تو پتا لگا ہو سکتا ہے ایک انسان بھی پوری دنیا ہو سکتا ہے😭🌍❤️🫂
+Ap Meri Duniyaaa Heinnn Mera Sb Kuch Hein😭🌸🫶
+I Love You Soooo muchhhh bestoo jee😩🤍✨🫀
+داستان ختم ہونے والی ہے .😭🌍🫂🫀
+
+Wish YuHh Again Happiest Birthday tOo YuHh
+Mere bestoo 🫀🥹🧿`;
+LETTER.sign = CONFIG.from;
+</script>
+<script src="couple.js"></script>
+</body>
+</html>
